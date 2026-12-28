@@ -1,7 +1,7 @@
 # @fozikio/tools-graph
 
 > **Built into cortex-engine v1.0.0+**
-> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core — no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
+> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core â€” no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
 
 
 Graph analysis plugin for cortex-engine. Inspect, link, and enrich the memory graph with connectivity reports, manual edges, and semantic suggestions.
@@ -23,19 +23,13 @@ npm install @fozikio/tools-graph
 
 ## Usage
 
+List the package under `plugins` in your cortex config (`.fozikio/agent.yaml`, or `.fozikio/config.yaml` if you have no `agent.yaml`). The engine imports it and registers its tools:
+
 ```yaml
-# cortex-engine config
-plugins:
-  - package: "@fozikio/tools-graph"
-```
-
-```typescript
-import graphPlugin from "@fozikio/tools-graph";
-import { CortexEngine } from "@fozikio/cortex-engine";
-
-const engine = new CortexEngine({
-  plugins: [graphPlugin],
-});
+cortex:
+  store: sqlite
+  plugins:
+    - "@fozikio/tools-graph"
 ```
 
 ## Documentation
